@@ -1,0 +1,13 @@
+name: sshpf
+description: Controls SSH port forwards
+version: 0.1.0
+repository: https://github.com/blimster/sshpf
+
+environment:
+  sdk: ^3.13.1
+
+dependencies:
+  args: ^2.7.0
+
+dev_dependencies:
+  lints: ^6.1.0
